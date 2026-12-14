@@ -1,0 +1,27 @@
+{
+  "city": "Kochi",
+  "country": "India",
+  "coordinates": {
+    "latitude": 9.9312,
+    "longitude": 76.2673
+  },
+  "fetched_at_utc": "2026-12-10T18:51:09.177547+00:00",
+  "current_weather": {
+    "time": "2026-12-10T18:45",
+    "interval": 900,
+    "temperature_2m": 26.4,
+    "relative_humidity_2m": 84,
+    "rain": 0.0,
+    "wind_speed_10m": 3.1,
+    "weather_code": 3
+  },
+  "current_units": {
+    "time": "iso8601",
+    "interval": "seconds",
+    "temperature_2m": "\u00b0C",
+    "relative_humidity_2m": "%",
+    "rain": "mm",
+    "wind_speed_10m": "km/h",
+    "weather_code": "wmo code"
+  }
+}
